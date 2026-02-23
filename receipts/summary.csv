@@ -1,0 +1,90 @@
+date,description,amount,receipt_file,receipt_type
+2025-10-28,Annual Membership Renewal Fee,45.87,annual_membership_renewal_2025-10-28.txt,text
+2025-10-30,Anthropic,138.25,anthropic_2025-10-30.txt,text
+2025-10-30,Amazon,142.58,amazon_2025-10-30.pdf,pdf
+2025-11-01,Anthropic,148.68,anthropic_2025-11-01.txt,text
+2025-11-01,Google GSuite Aurit,114.0,google_gsuite_2025-11-01.txt,text
+2025-11-01,Google Cloud,399.51,google_cloud_2025-11-01.txt,text
+2025-11-01,Vercel,5.83,vercel_2025-11-01.txt,text
+2025-11-02,Amazon Web Services,47.81,amazon_web_services_2025-11-02.pdf,pdf
+2025-11-04,Slack,70.22,slack_technologies_2025-11-04.txt,text
+2025-11-04,Anthropic,86.75,anthropic_2025-11-04.txt,text
+2025-11-06,Ettan,178.84,ettan_2025-11-06.jpg,image
+2025-11-06,Anthropic,130.88,anthropic_subscription_2025-11-06.txt,text
+2025-11-06,Figma,15.4,figma_2025-11-06.txt,text
+2025-11-07,Anthropic,100.26,anthropic_subscription_2025-11-07.txt,text
+2025-11-07,Vercel,126.43,vercel_2025-11-07.txt,text
+2025-11-09,Anthropic,144.92,anthropic_2025-11-09.pdf,pdf
+2025-11-10,Notion Labs,152.04,notion_labs_2025-11-10.txt,text
+2025-11-15,Lazy Dog Restaurant,167.67,lazy_dog_restaurant_2025-11-15.jpg,image
+2025-11-15,Anthropic,134.45,anthropic_2025-11-15.pdf,pdf
+2025-11-17,Murf.ai,26.22,murf_ai_2025-11-17.txt,text
+2025-11-20,Anthropic,95.62,anthropic_2025-11-20.pdf,pdf
+2025-11-26,Dell,859.62,dell_2025-11-26.pdf,pdf
+2025-11-26,Anthropic,134.34,anthropic_2025-11-26.txt,text
+2025-11-26,Github,39.53,github_2025-11-26.txt,text
+2025-12-01,Perplexity AI,2.18,perplexity_ai_2025-12-01.txt,text
+2025-12-01,Anthropic,138.94,anthropic_2025-12-01.txt,text
+2025-12-01,Cloud,538.93,cloud_services_2025-12-01.txt,text
+2025-12-01,Perplexity AI,123.53,perplexity_ai_2025-12-01.pdf,pdf
+2025-12-01,Vercel,6.12,vercel_2025-12-01.txt,text
+2025-12-01,GSuite Aurit,178.24,gsuite_aurit_2025-12-01.txt,text
+2025-12-02,Crepevine,103.59,crepevine_2025-12-02.jpg,image
+2025-12-02,Amazon Web Services,46.7,amazon_web_services_2025-12-02.pdf,pdf
+2025-12-03,Anthropic,121.05,anthropic_ai_services_2025-12-03.pdf,pdf
+2025-12-04,Slack,50.11,slack_technologies_2025-12-04.txt,text
+2025-12-05,Anthropic,99.0,anthropic_2025-12-05.txt,text
+2025-12-06,Figma,21.8,figma_2025-12-06.txt,text
+2025-12-06,Figma,197.18,figma_2025-12-06_2.txt,text
+2025-12-07,Anthropic,100.78,anthropic_2025-12-07.txt,text
+2025-12-07,Vercel,126.43,vercel_2025-12-07.txt,text
+2025-12-08,Anthropic,143.14,anthropic_2025-12-08.pdf,pdf
+2025-12-09,Chavelas,88.57,chavelas_2025-12-09.jpg,image
+2025-12-09,Anthropic,146.79,anthropic_2025-12-09.txt,text
+2025-12-10,Anthropic,134.4,anthropic_2025-12-10.txt,text
+2025-12-10,Notion Labs Inc.,195.3,notion_labs_inc_2025-12-10.txt,text
+2025-12-11,Bobby Van's 50th St,638.1,bobby_van_s_50th_st_2025-12-11.jpg,image
+2025-12-11,Anthropic,153.24,anthropic_ai_services_2025-12-11.pdf,pdf
+2025-12-11,Anthropic,105.45,anthropic_ai_services_2025-12-11.txt,text
+2025-12-12,Anthropic,100.97,anthropic_2025-12-12.txt,text
+2025-12-14,Anthropic,137.46,anthropic_2025-12-14.txt,text
+2025-12-15,Anthropic,140.19,anthropic_ai_services_2025-12-15.txt,text
+2025-12-16,Evvia,193.44,evvia_estiatorio_2025-12-16.jpg,image
+2025-12-17,Amazon Marketplace,244.18,amazon_marketplace_2025-12-17.pdf,pdf
+2025-12-17,Anthropic,115.68,anthropic_ai_services_inc_2025-12-17.txt,text
+2025-12-17,Murf AI,20.82,murf_ai_2025-12-17.txt,text
+2025-12-18,Khazana by Chef Sanj,351.57,khazana_by_chef_sanj_2025-12-18.jpg,image
+2025-12-19,Anthropic,121.99,anthropic_2025-12-19.pdf,pdf
+2025-12-20,Anthropic,86.54,anthropic_2025-12-20.txt,text
+2025-12-22,Anthropic,98.9,anthropic_2025-12-22.txt,text
+2025-12-23,OpenAI,103.57,openai_services_2025-12-23.pdf,pdf
+2025-12-24,Anthropic,123.73,anthropic_2025-12-24.txt,text
+2025-12-26,GitHub,26.63,github_2025-12-26.txt,text
+2025-12-27,Anthropic,126.45,anthropic_2025-12-27.txt,text
+2025-12-30,Anthropic,101.88,anthropic_2025-12-30.txt,text
+2025-12-31,Atlassian,87.01,atlassian_2025-12-31.txt,text
+2025-12-31,Anthropic,132.82,anthropic_2025-12-31.txt,text
+2026-01-01,Cloud,684.76,cloud_2026-01-01.txt,text
+2026-01-01,Workspace,166.29,workspace_2026-01-01.pdf,pdf
+2026-01-01,Vercel MKT Neon,7.74,vercel_market_2026-01-01.txt,text
+2026-01-02,Anthropic,86.91,anthropic_subscription_services_2026-01-02.txt,text
+2026-01-02,Amazon Web Services,47.81,amazon_web_services_2026-01-02.pdf,pdf
+2026-01-03,Anthropic,120.47,anthropic_2026-01-03.txt,text
+2026-01-04,Slack,61.43,slack_technologies_2026-01-04.txt,text
+2026-01-04,Anthropic,99.59,anthropic_2026-01-04.txt,text
+2026-01-05,Anthropic,132.44,anthropic_subscription_service_2026-01-05.txt,text
+2026-01-06,Anthropic,123.81,anthropic_2026-01-06.txt,text
+2026-01-06,Figma,16.65,figma_2026-01-06.txt,text
+2026-01-07,Anthropic,127.73,anthropic_ai_services_2026-01-07.txt,text
+2026-01-07,Vercel Inc.,142.28,vercel_inc_2026-01-07.txt,text
+2026-01-08,Anthropic,84.74,anthropic_2026-01-08.txt,text
+2026-01-09,Anthropic,142.74,anthropic_2026-01-09.txt,text
+2026-01-10,"Notion Labs, Inc.",171.35,notion_labs_inc_2026-01-10.txt,text
+2026-01-12,Anthropic,152.94,anthropic_2026-01-12.pdf,pdf
+2026-01-16,Anthropic,104.47,anthropic_2026-01-16.pdf,pdf
+2026-01-17,Murf.ai,24.18,murf_ai_2026-01-17.txt,text
+2026-01-22,Anthropic,137.11,anthropic_2026-01-22.txt,text
+2026-01-23,1Password Trial,264.78,1password_2026-01-23.txt,text
+2026-01-26,"GitHub, Inc.",39.53,github_inc_2026-01-26.txt,text
+2026-01-27,Anthropic,90.95,anthropic_2026-01-27.txt,text
+2026-01-28,Anthropic,38.54,anthropic_2026-01-28.txt,text

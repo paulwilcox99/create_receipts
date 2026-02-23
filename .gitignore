@@ -1,6 +1,5 @@
 .env
 venv/
-receipts/
 statements/
 __pycache__/
 *.pyc
